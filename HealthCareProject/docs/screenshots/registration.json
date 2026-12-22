@@ -1,0 +1,8 @@
+{"image":"registration.png","width":480,"height":518,"components":[
+  {"name":"txtRegId","x":59,"y":127,"width":362,"height":36},
+  {"name":"txtRegPassword","x":59,"y":227,"width":362,"height":36},
+  {"name":"txtRegConfirmation","x":59,"y":327,"width":362,"height":36},
+  {"name":"lblRegMessage","x":59,"y":375,"width":362,"height":42},
+  {"name":"btnRegister","x":59,"y":429,"width":176,"height":38},
+  {"name":"btnOpenLogin","x":245,"y":429,"width":176,"height":38}
+]}

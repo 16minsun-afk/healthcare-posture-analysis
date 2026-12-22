@@ -1,0 +1,7 @@
+{"image":"login.png","width":440,"height":424,"components":[
+  {"name":"txtLoginId","x":59,"y":157,"width":322,"height":36},
+  {"name":"txtLoginPassword","x":59,"y":233,"width":322,"height":36},
+  {"name":"lblLoginMessage","x":59,"y":281,"width":322,"height":42},
+  {"name":"btnLogin","x":59,"y":335,"width":156,"height":38},
+  {"name":"btnOpenRegistration","x":225,"y":335,"width":156,"height":38}
+]}

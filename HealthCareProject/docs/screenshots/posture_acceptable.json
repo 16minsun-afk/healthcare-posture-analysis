@@ -1,0 +1,15 @@
+{"image":"posture_acceptable.png","width":976,"height":819,"components":[
+  {"name":"lblUserInfo","x":773,"y":27,"width":77,"height":20},
+  {"name":"btnLogout","x":862,"y":18,"width":92,"height":38},
+  {"name":"btnSelectGallery","x":41,"y":125,"width":139,"height":38},
+  {"name":"btnCapturePhoto","x":188,"y":125,"width":97,"height":38},
+  {"name":"lblPhotoPreview","x":41,"y":175,"width":440,"height":495},
+  {"name":"lblPhotoMessage","x":41,"y":682,"width":440,"height":42},
+  {"name":"cmbExerciseType","x":535,"y":125,"width":170,"height":38},
+  {"name":"btnAssess","x":713,"y":125,"width":97,"height":38},
+  {"name":"lblSkeleton","x":535,"y":175,"width":399,"height":300},
+  {"name":"lblStatus","x":535,"y":485,"width":105,"height":33},
+  {"name":"lblScore","x":658,"y":489,"width":88,"height":24},
+  {"name":"tblFindings","x":536,"y":558,"width":398,"height":89},
+  {"name":"txtFeedback","x":536,"y":683,"width":398,"height":94}
+]}
