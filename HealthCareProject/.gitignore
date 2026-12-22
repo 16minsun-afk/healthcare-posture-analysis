@@ -1,0 +1,20 @@
+# 빌드 산출물
+target/
+
+# 실행 중 생성되는 회원 DB(H2 파일)
+data/
+
+# 로그/임시 파일
+*.log
+*.tmp
+
+# IDE 설정
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Python 캐시(tools/make_samples.py)
+__pycache__/
