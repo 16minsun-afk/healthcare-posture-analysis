@@ -1,0 +1,16 @@
+# 제출용 산출물 (저장소에는 올리지 않는다)
+*.zip
+*.hwp
+
+# UML 다이어그램 내보내기 임시 폴더 (필요한 그림은 docs/diagrams 에 둔다)
+uml/export/
+*.~ml
+
+# 빌드·실행 산출물
+HealthCareProject/target/
+HealthCareProject/data/
+
+# IDE
+.idea/
+*.iml
+.vscode/
