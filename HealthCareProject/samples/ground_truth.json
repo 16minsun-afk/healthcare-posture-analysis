@@ -1,0 +1,319 @@
+{
+ "squat_good.png": {
+  "exercise": "SQUAT",
+  "description": "기준에 맞는 스쿼트",
+  "people": [
+   {
+    "angles": {
+     "kneeAngle": 80.0,
+     "torsoLean": 36.0,
+     "shinLean": 28.0,
+     "bodyLine": 122.0,
+     "elbowAngle": 162.0
+    },
+    "joints": {
+     "ankle": [
+      420.0,
+      586.5
+     ],
+     "knee": [
+      486.9,
+      460.7
+     ],
+     "hip": [
+      351.4,
+      416.6
+     ],
+     "shoulder": [
+      452.8,
+      277.1
+     ],
+     "neck": [
+      463.8,
+      249.2
+     ],
+     "head": [
+      473.3,
+      206.7
+     ],
+     "elbow": [
+      546.7,
+      297.0
+     ],
+     "wrist": [
+      634.7,
+      287.8
+     ],
+     "toe": [
+      483.0,
+      600.0
+     ]
+    }
+   }
+  ]
+ },
+ "squat_shallow.png": {
+  "exercise": "SQUAT",
+  "description": "덜 앉은 스쿼트",
+  "people": [
+   {
+    "angles": {
+     "kneeAngle": 142.0,
+     "torsoLean": 16.0,
+     "shinLean": 10.6,
+     "bodyLine": 155.6,
+     "elbowAngle": 162.0
+    },
+    "joints": {
+     "ankle": [
+      420.0,
+      586.5
+     ],
+     "knee": [
+      446.3,
+      446.5
+     ],
+     "hip": [
+      380.8,
+      319.9
+     ],
+     "shoulder": [
+      428.4,
+      154.1
+     ],
+     "neck": [
+      433.4,
+      124.5
+     ],
+     "head": [
+      437.6,
+      81.2
+     ],
+     "elbow": [
+      522.3,
+      174.0
+     ],
+     "wrist": [
+      610.3,
+      164.8
+     ],
+     "toe": [
+      483.0,
+      600.0
+     ]
+    }
+   }
+  ]
+ },
+ "squat_lean.png": {
+  "exercise": "SQUAT",
+  "description": "상체를 과도하게 숙인 스쿼트",
+  "people": [
+   {
+    "angles": {
+     "kneeAngle": 84.0,
+     "torsoLean": 72.0,
+     "shinLean": 26.9,
+     "bodyLine": 86.9,
+     "elbowAngle": 162.0
+    },
+    "joints": {
+     "ankle": [
+      420.0,
+      586.5
+     ],
+     "knee": [
+      484.4,
+      459.4
+     ],
+     "hip": [
+      351.3,
+      408.6
+     ],
+     "shoulder": [
+      515.3,
+      355.3
+     ],
+     "neck": [
+      535.9,
+      333.4
+     ],
+     "head": [
+      554.4,
+      294.1
+     ],
+     "elbow": [
+      609.2,
+      375.3
+     ],
+     "wrist": [
+      697.3,
+      366.0
+     ],
+     "toe": [
+      483.0,
+      600.0
+     ]
+    }
+   }
+  ]
+ },
+ "pushup_shallow.png": {
+  "exercise": "PUSHUP",
+  "description": "팔을 덜 굽힌 푸시업",
+  "people": [
+   {
+    "angles": {
+     "kneeAngle": 180.0,
+     "torsoLean": 72.0,
+     "shinLean": 72.0,
+     "bodyLine": 180.0,
+     "elbowAngle": 146.0
+    },
+    "joints": {
+     "ankle": [
+      251.7,
+      568.5
+     ],
+     "knee": [
+      387.3,
+      524.5
+     ],
+     "hip": [
+      522.8,
+      480.4
+     ],
+     "shoulder": [
+      686.8,
+      427.1
+     ],
+     "neck": [
+      714.6,
+      415.8
+     ],
+     "head": [
+      756.5,
+      403.8
+     ],
+     "elbow": [
+      638.8,
+      510.2
+     ],
+     "wrist": [
+      645.0,
+      598.5
+     ],
+     "toe": [
+      242.7,
+      603.0
+     ]
+    }
+   }
+  ]
+ },
+ "two_people.png": {
+  "exercise": "SQUAT",
+  "description": "두 사람이 함께 찍힌 사진",
+  "people": [
+   {
+    "angles": {
+     "kneeAngle": 84.0,
+     "torsoLean": 34.0,
+     "shinLean": 26.9,
+     "bodyLine": 124.9,
+     "elbowAngle": 162.0
+    },
+    "joints": {
+     "ankle": [
+      247.5,
+      586.5
+     ],
+     "knee": [
+      311.9,
+      459.4
+     ],
+     "hip": [
+      178.8,
+      408.6
+     ],
+     "shoulder": [
+      275.2,
+      265.6
+     ],
+     "neck": [
+      285.7,
+      237.5
+     ],
+     "head": [
+      294.7,
+      194.9
+     ],
+     "elbow": [
+      369.1,
+      285.6
+     ],
+     "wrist": [
+      457.2,
+      276.3
+     ],
+     "toe": [
+      310.5,
+      600.0
+     ]
+    }
+   },
+   {
+    "angles": {
+     "kneeAngle": 150.0,
+     "torsoLean": 12.0,
+     "shinLean": 8.4,
+     "bodyLine": 161.4,
+     "elbowAngle": 162.0
+    },
+    "joints": {
+     "ankle": [
+      697.5,
+      586.5
+     ],
+     "knee": [
+      718.3,
+      445.5
+     ],
+     "hip": [
+      665.9,
+      313.0
+     ],
+     "shoulder": [
+      701.7,
+      144.3
+     ],
+     "neck": [
+      705.5,
+      114.5
+     ],
+     "head": [
+      708.7,
+      71.2
+     ],
+     "elbow": [
+      795.6,
+      164.3
+     ],
+     "wrist": [
+      883.6,
+      155.0
+     ],
+     "toe": [
+      760.5,
+      600.0
+     ]
+    }
+   }
+  ]
+ },
+ "empty_room.png": {
+  "exercise": "SQUAT",
+  "description": "사람이 없는 사진",
+  "people": []
+ }
+}
