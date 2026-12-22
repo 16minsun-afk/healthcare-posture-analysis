@@ -1,0 +1,39 @@
+package healthcare.auth;
+
+/**
+ * 로그인입력: 로그인 화면에서 입력한 값.
+ */
+public final class LoginInput {
+
+    private final String id;
+    private final String password;
+
+    /**
+     * 로그인입력을 생성한다. null은 빈 문자열로 바꾼다.
+     *
+     * @param id       아이디
+     * @param password 비밀번호
+     */
+    public LoginInput(String id, String password) {
+        this.id = id == null ? "" : id.trim();
+        this.password = password == null ? "" : password;
+    }
+
+    /**
+     * 아이디를 돌려준다.
+     *
+     * @return 앞뒤 공백을 제거한 아이디
+     */
+    public String getId() {
+        return id;
+    }
+
+    /**
+     * 비밀번호를 돌려준다.
+     *
+     * @return 비밀번호
+     */
+    public String getPassword() {
+        return password;
+    }
+}
